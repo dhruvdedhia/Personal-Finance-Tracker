@@ -1,0 +1,13 @@
+date,description,amount,type,category,payment_mode,notes
+2026-04-01,Salary Credit,70000,income,Salary,netbanking,
+2026-04-02,Zepto Groceries,1850,expense,Food & Dining,UPI,Weekly groceries
+2026-04-03,Ola Cab,320,expense,Transport,UPI,Office commute
+2026-04-04,Netflix Subscription,649,expense,Entertainment,card,Monthly plan
+2026-04-05,Amazon Purchase,2499,expense,Shopping,card,Book order
+2026-04-07,Swiggy Order,540,expense,Food & Dining,UPI,Dinner
+2026-04-08,Electricity Bill,1450,expense,Housing & Utilities,netbanking,March bill
+2026-04-10,Apollo Pharmacy,380,expense,Health & Fitness,UPI,
+2026-04-11,Freelance Payment,8000,income,Freelance,UPI,Dashboard project
+2026-04-12,Gym Membership,1500,expense,Health & Fitness,UPI,Monthly fee
+2026-04-13,Myntra Order,1899,expense,Shopping,card,
+2026-04-15,Metro Card Recharge,500,expense,Transport,UPI,
