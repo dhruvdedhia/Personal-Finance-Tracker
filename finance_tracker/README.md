@@ -1,9 +1,8 @@
 # Personal Finance Tracker
 
-A full-stack data analytics project — from raw transaction data to an interactive Plotly Dash dashboard — built with Python, Pandas, SQLite, and machine learning.
+A data analytic project — from raw transaction data to an interactive Plotly Dash dashboard — built with Python, Pandas, SQLite, and machine learning.
 
-> **Built by Dhruv Dedhia** | MSc Data Science, University of Surrey | [LinkedIn](#) | [Portfolio](#)
-
+> **Built by Dhruv Dedhia** 
 ---
 
 ## What it does
